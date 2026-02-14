@@ -12,7 +12,6 @@ et teste une liste complète de chemins connus pour récupérer logos, capsules,
 
 Pour récupérer l'identifiant du jeu que vous voulez récupérer les assets, vous pouvez le retrouver sur le site web [SteamDB.info](https://steamdb.info/)
 
----
 
 ## 🚀 Fonctionnalités
 
@@ -22,7 +21,6 @@ Pour récupérer l'identifiant du jeu que vous voulez récupérer les assets, vo
 * Résumé clair des fichiers trouvés / absents
 * Script simple, sans dépendances externes
 
----
 
 ## 📦 Prérequis
 
@@ -33,8 +31,6 @@ Vérifier votre version :
 ```bash
 node -v
 ```
-
----
 
 ## 🛠 Installation
 
@@ -47,7 +43,6 @@ cd <repo>
 
 Aucune dépendance à installer.
 
----
 
 ## ▶️ Utilisation
 
@@ -61,7 +56,6 @@ npm run start -- <AppID>
 npm run start -- 730
 ```
 
----
 
 ## 📁 Structure de sortie
 
@@ -81,7 +75,6 @@ output/730/library_hero.jpg
 
 Les dossiers sont créés automatiquement si inexistants.
 
----
 
 ## 🧠 Assets testés
 
@@ -131,7 +124,6 @@ Le script vérifie les chemins suivants :
 * icon.png
 * icon.jpg
 
----
 
 ## ⚙️ Fonctionnement interne
 
@@ -148,7 +140,6 @@ Résultat :
   Trouvés : X
   Absents : Y
 ```
----
 
 ## ⚠️ Limitations
 
@@ -160,7 +151,6 @@ Résultat :
   * Les assets spécifiques aux DLC
   * Les endpoints API Steam protégés
 
----
 
 ## 🧾 Licence
 
